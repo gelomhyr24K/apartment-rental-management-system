@@ -29,6 +29,7 @@ coverage/
 
 # Academic PDF deliverables (kept locally, excluded from backend repo)
 laboratory-activities/
+prepare for upload in google classroom/
 
 # IDE workspace settings (VS Code)
 .idea/
